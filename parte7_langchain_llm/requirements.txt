@@ -1,0 +1,15 @@
+# Dipendenze degli esercizi della Parte 7 (LangChain e LLM)
+# torch (CPU) viene installato a parte nel Dockerfile, prima di queste.
+langchain
+langchain-core
+langchain-community
+langchain-anthropic
+langchain-huggingface
+sentence-transformers
+langchain-text-splitters
+faiss-cpu
+pypdf
+langgraph
+python-dotenv
+reportlab
+numpy

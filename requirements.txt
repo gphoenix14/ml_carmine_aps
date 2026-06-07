@@ -1,0 +1,31 @@
+# Requisiti completi del corso (unione di tutte le parti).
+# Per una singola parte conviene usare il requirements.txt nella sua cartella.
+# La Parte 1 non ha dipendenze (solo libreria standard).
+
+# --- Parti 2-5: NumPy, Pandas, Visualizzazione, scikit-learn ---
+numpy==1.26.4
+scipy==1.14.1
+pandas==2.2.3
+matplotlib==3.9.2
+seaborn==0.13.2
+scikit-learn==1.5.2
+joblib==1.4.2
+threadpoolctl==3.5.0
+
+# --- Parte 6: Deep Learning ---
+tensorflow==2.19.0
+pillow==10.4.0
+
+# --- Parte 7: LangChain / LLM (vedi parte7_langchain_llm/requirements.txt) ---
+langchain
+langchain-core
+langchain-community
+langchain-anthropic
+langchain-huggingface
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+pypdf
+langgraph
+python-dotenv
+reportlab

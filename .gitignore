@@ -1,0 +1,25 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Ambienti virtuali
+.venv/
+venv/
+env/
+
+# Chiavi API / variabili d'ambiente
+.env
+
+# Output generati dagli esercizi
+**/report_spese.json
+parte4_visualizzazione/**/ex*.png
+parte7_langchain_llm/**/manuale.pdf
+parte7_langchain_llm/**/*faiss*/
+
+# Sistema operativo / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
